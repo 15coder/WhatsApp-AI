@@ -6,3 +6,9 @@ id = "ywLh0g2Y4MIG56UYqdihx"
 uri = "file://whatsapp-ai-bot.tar.gz"
 type = "unspecified"
 title = "WhatsApp AI Bot - المشروع الكامل"
+
+[[outputs]]
+id = "2AnNIPzq9b1wu3OhREnK6"
+uri = "file://whatsapp-ai-bot.zip"
+type = "unspecified"
+title = "WhatsApp AI Bot - ملف ZIP"
